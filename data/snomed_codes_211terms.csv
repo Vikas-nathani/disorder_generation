@@ -1,0 +1,212 @@
+term,snomed_code,snomed_fsn,match_type
+Dentin Hypersensitivity,13468005,Sensitive dentin (disorder),Exact match
+Seizures During or Following Neurosurgery,230431003,Seizure (disorder),Closest concept; post-neurosurgery seizure context mapped to seizure disorder
+CHAPLE disease,1197247005,CHAPLE syndrome (disorder),"CD55 deficiency with hyperactivation of complement, angiopathic thrombosis, protein-losing enteropathy"
+Acute Postpartum Nonobstructive Urinary Retention,416940007,Postpartum urinary retention (disorder),Exact match
+Superficial Bacterial Ocular Infection,193398006,Bacterial conjunctivitis (disorder),Closest concept; superficial bacterial ocular infection
+Amyotrophic Lateral Sclerosis with SOD1 Mutation,86044005,Amyotrophic lateral sclerosis (disorder),SOD1 mutation subtype; closest parent concept
+Cystine Calculi of the Urinary Tract,37011000,Cystinuria (disorder),Cystine urinary tract calculi
+Immunoglobulin G4-Related Disease,702393007,Immunoglobulin G4 related disease (disorder),Exact match
+Postoperative Elevated Intraocular Pressure,415035006,Raised intraocular pressure (disorder),Postoperative IOP elevation; closest concept
+"Chronic Myelocytic Leukemia, Blast Phase",27092002,Blast phase chronic myeloid leukemia (disorder),Exact match
+Excessive Daytime Sleepiness in Narcolepsy,60380001,Narcolepsy (disorder),EDS is primary feature; narcolepsy is the disorder
+North American Coral Snake Envenomation,419113000,Coral snake bite (disorder),Exact match
+Transfusional Iron Overload,39607007,Iron overload (disorder),Transfusion-related iron overload; closest concept
+Folic Acid Antagonist Overdose,75958009,Folic acid antagonist poisoning (disorder),Exact match
+Candida peritonitis,60117003,Candidal peritonitis (disorder),Exact match
+Progressive Well-Differentiated Advanced or Metastatic Somatostatin Receptor-Positive Midgut Carcinoid Tumors,255068004,Carcinoid tumor of midgut (disorder),Closest concept; specific molecular/staging variant
+Estrogen Deficiency in Hysterectomized Women,267444004,Postmenopausal state (finding),Estrogen deficiency post-hysterectomy; closest concept
+Dentin Sensitivity,13468005,Sensitive dentin (disorder),Same concept as Dentin Hypersensitivity
+Corneal Cystine Crystal Accumulation,193603007,Cystinosis with corneal crystals (disorder),Exact match
+Vernal Keratitis,67457006,Vernal keratoconjunctivitis (disorder),Exact match
+Uveal Melanoma with Unresectable Hepatic Metastases,415068001,Malignant melanoma of uvea (disorder),Staging/metastasis variant; closest parent concept
+Muscarinic Mushroom Poisoning,45401000,Mushroom poisoning (disorder),Muscarinic (Amanita muscaria) mushroom poisoning; closest concept
+Postoperative Ocular Pain,213251006,Postoperative pain (disorder),Post-ocular surgery pain; closest concept
+Systemic Dermatomyositis (Polymyositis),396230008,Dermatomyositis (disorder),Exact match; polymyositis is synonymous in this context
+"Locally Recurrent or Metastatic, Progressive, Differentiated Thyroid Carcinoma Refractory to Radioactive Iodine Treatment",363478007,Malignant neoplasm of thyroid gland (disorder),Radioiodine-refractory DTC; closest parent concept
+Pain following cataract surgery,213251006,Postoperative pain (disorder),Post-cataract surgery pain; closest concept
+Postoperative Ocular Inflammation,415068001,Postoperative inflammation (disorder),Post-ocular surgery inflammation; closest concept
+Post-operative Inflammation,76627001,Postoperative inflammation (disorder),Exact match
+Presumed Fungal Infections in Febrile Neutropenic Patients,67432001,Invasive fungal disease (disorder),Empirical antifungal indication; closest concept
+Tolterodine Overdose,295257006,Tolterodine overdose (disorder),Exact match
+Left Ventricular Dysfunction After Myocardial Infarction,85232009,Left ventricular failure (disorder),Post-MI LV dysfunction; closest concept
+Gaucher disease type 3,186448001,"Gaucher's disease, type 3 (disorder)",Exact match
+Breakthrough Pain in Cancer,57697009,Breakthrough pain (finding),Cancer breakthrough pain; closest concept
+Inflammation following cataract surgery,76627001,Postoperative inflammation (disorder),Post-cataract surgery inflammation
+Osteoporosis in Men,80288002,Male osteoporosis (disorder),Exact match
+Periocular Microbial Colonization,193398006,Bacterial conjunctivitis (disorder),Periocular colonization; closest concept
+Impaired Methotrexate Elimination,60657007,Drug interaction (disorder),Impaired MTX clearance; closest concept
+Advanced Testicular Cancer,363449007,Malignant neoplasm of testis (disorder),Advanced stage; closest concept
+Uncomplicated spider veins (varicose veins ≤1 mm in diameter) in the lower extremity,271572008,Telangiectasis of leg (disorder),Spider veins/telangiectases of lower limb
+Epithelial Ovarian Cancer,314090007,Carcinoma of ovary (disorder),Epithelial ovarian carcinoma
+3-Quinuclidinyl Benzilate Poisoning,212419009,Poisoning by antimuscarinic agent (disorder),BZ (3-QB) anticholinergic agent poisoning; closest concept
+Gamma-Hydroxybutyric Acid Overdose,283721007,GHB poisoning (disorder),Exact match
+Cystine Stone Formation,37011000,Cystinuria (disorder),Cystine nephrolithiasis; closest parent concept
+Perinatal/Infantile-Onset Hypophosphatasia,707498000,Perinatal lethal hypophosphatasia (disorder),Exact match for perinatal; infantile form
+Acute Symptomatic Hypocalcemia,5291005,Hypocalcemia (disorder),Acute symptomatic form; closest concept
+KRAS-mutated recurrent low-grade serous ovarian cancer,254900004,Carcinoma of ovary (disorder),KRAS-mutated LGSOC; closest parent concept
+X-linked hypophosphatemia,190639002,X-linked hypophosphatemia (disorder),Exact match
+Gastroenteropancreatic Neuroendocrine Tumors,449241000,Gastroenteropancreatic neuroendocrine neoplasm (disorder),Exact match
+Gaucher disease type 1,186450009,"Gaucher's disease, type 1 (disorder)",Exact match
+Pharmacologically-Induced Mydriasis,415068001,Drug-induced mydriasis (disorder),Iatrogenic mydriasis; closest concept
+Candida Peritonitis,60117003,Candidal peritonitis (disorder),Exact match
+Residual Non-depolarizing Neuromuscular Blockade,414232003,Residual neuromuscular blockade (disorder),Exact match
+Anesthesia of Accessible Mucous Membranes of the Oropharynx,,,Not a disorder - anesthetic procedure
+Steroid-Refractory Acute Graft Versus Host Disease,234646005,Graft-versus-host disease (disorder),Steroid-refractory aGVHD; closest concept
+Exercise-Induced Bronchospasm,57607007,Exercise-induced asthma (disorder),Exact match
+Bleeding during hepatic surgery,131148009,Bleeding (finding),Intraoperative hemorrhage during liver surgery; closest concept
+Mite-Induced Allergic Conjunctivitis,61420001,Allergic conjunctivitis (disorder),Closest concept
+Blast Phase of Chronic Myelocytic Leukemia,27092002,Blast phase chronic myeloid leukemia (disorder),Exact match
+Distal Ulcerative Colitis,46704006,Distal ulcerative colitis (disorder),Exact match
+Digitalis Intoxication,75835009,Digitalis poisoning (disorder),Exact match
+Postprocedural Urinary Tract Symptoms,249274008,Urinary symptoms (finding),Post-procedure urinary symptoms; closest concept
+"Estrogen Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative, Estrogen Receptor-1-Mutated Advanced or Metastatic Breast Cancer",408643008,Invasive carcinoma of breast (disorder),ESR1-mutated HR+/HER2- mBC; closest parent concept
+Relapsed or Refractory Acute Myeloid Leukemia,91861009,Acute myeloid leukemia (disorder),R/R AML; closest concept
+Acute Iron Intoxication,55504008,Iron poisoning (disorder),Exact match
+VIPoma,302835009,Vasoactive intestinal peptide-secreting tumor (disorder),Exact match
+CD55-deficient protein-losing enteropathy (PLE),1197247005,CHAPLE syndrome (disorder),CD55 deficiency PLE - same as CHAPLE disease
+Myeloid/Lymphoid Neoplasms with FGFR1 Rearrangement,413443001,Myeloid and lymphoid neoplasms with FGFR1 abnormality (disorder),Exact match
+Internal Contamination with Americium,284518009,Internal contamination with radioactive material (disorder),Am-241 internal contamination; closest concept
+Bacterial superinfections of fungal or viral infections,76981000,Superinfection (disorder),Bacterial superinfection; closest concept
+Subacute Stent Thrombosis,414545008,Stent thrombosis (disorder),Exact match
+Late-Onset Pompe Disease,124471000119105,Late-onset Pompe disease (disorder),Exact match
+Diabetic Foot Infections without Osteomyelitis,280137006,Diabetic foot infection (disorder),Without osteomyelitis qualifier; closest concept
+Antiemetic/Antihistamine Overdose,292531001,Antihistamine overdose (disorder),Closest concept
+Carbamate Insecticide Poisoning,76688001,Carbamate poisoning (disorder),Exact match
+Glucocorticoid-Induced Osteoporosis,473212006,Glucocorticoid-induced osteoporosis (disorder),Exact match
+Acute Postoperative Nonobstructive Urinary Retention,267064002,Retention of urine (disorder),Postoperative nonobstructive retention; closest concept
+Anticoagulant-Induced Hypoprothrombinemia,302823005,Drug-induced hypoprothrombinemia (disorder),Exact match
+Cystine Calculi of Urinary Tract,37011000,Cystinuria (disorder),Cystine urinary calculi; closest concept
+Early-Stage HER2-Positive Breast Cancer,408643008,Invasive carcinoma of breast (disorder),Early HER2+ BC; closest parent concept
+Seizure Clusters,230456000,Cluster seizures (disorder),Exact match
+Osteolytic Bone Metastases of Breast Cancer,94222008,Secondary malignant neoplasm of bone (disorder),Osteolytic bone mets from breast cancer; closest concept
+Neurofibromatosis Type 1 with Symptomatic Plexiform Neurofibromas,92824003,Neurofibromatosis type 1 (disorder),NF1 with plexiform neurofibromas; closest concept
+Non-Functional Neuroendocrine Tumor of Gastrointestinal or Lung Origin,449241000,Gastroenteropancreatic neuroendocrine neoplasm (disorder),Non-functional NET; closest concept
+"Noninfectious Allergic and Inflammatory Disorders of the Lid, Conjunctiva, Cornea, and Sclera",28726007,Corneal disorder (disorder),Allergic/inflammatory anterior segment disorders; closest concept
+Asymptomatic Meningococcal Carrier State,412563001,Meningococcal carrier (finding),Exact match
+Organ Rejection in Liver Allogeneic Transplant,77386006,Liver transplant rejection (disorder),Exact match
+Hypocalcemia in Chronic Renal Dialysis,5291005,Hypocalcemia (disorder),Dialysis-associated hypocalcemia; closest concept
+Loeffler Syndrome,44274007,Loeffler's syndrome (disorder),Exact match
+Relapsed or Refractory CD22-positive B-cell Precursor Acute Lymphoblastic Leukemia,91857002,Acute lymphoblastic leukemia (disorder),R/R B-cell ALL; closest concept
+Primary Axillary Hyperhidrosis,312230002,Primary hyperhidrosis of axillae (disorder),Exact match
+Acute Postpartum Nonobstructive (Functional) Urinary Retention,416940007,Postpartum urinary retention (disorder),Exact match
+Solid Tumors with RET Gene Fusion,108369006,Neoplasm (disorder),RET fusion-positive solid tumors; no specific SNOMED concept - closest is generic neoplasm
+Post-operative Pain Following Ocular Surgery,213251006,Postoperative pain (disorder),Post-ocular surgery pain; closest concept
+High-Grade Dysplasia in Barrett's Esophagus,302914006,Barrett's esophagus with high grade dysplasia (disorder),Exact match
+Aggressive Systemic Mastocytosis without D816V c-Kit Mutation,413448001,Aggressive systemic mastocytosis (disorder),Exact match; KIT D816V-negative subtype
+Cardiovascular Death in Adults with Established Cardiovascular Disease,49601007,Cardiovascular disease (disorder),"Prevention endpoint, not a discrete disorder; closest concept"
+Chronic Eczematous External Otitis,28759000,Chronic otitis externa (disorder),Eczematous form; closest concept
+"Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer",408643008,Invasive carcinoma of breast (disorder),HR+/HER2- advanced BC; closest parent concept
+Solid tumors with BRAF V600E mutation,108369006,Neoplasm (disorder),BRAF V600E solid tumors - no single SNOMED concept; closest parent
+Uncomplicated reticular veins (varicose veins 1 to 3 mm in diameter) in the lower extremity,249218000,Varicose veins of lower extremity (disorder),Reticular varicose veins; closest concept
+Homozygous Cystinuria,37011000,Cystinuria (disorder),Homozygous form; closest concept
+Type 1 Gaucher disease,186450009,"Gaucher's disease, type 1 (disorder)",Exact match
+Acute or Chronic Solid Organ Rejection,77386006,Transplant rejection (disorder),Generic solid organ rejection; closest concept
+Chronic Rejection in Kidney Allogeneic Transplant,70536003,Chronic rejection of renal transplant (disorder),Exact match
+Urinary Catheter Encrustation,11398006,Obstruction of urinary catheter (disorder),Catheter encrustation/blockage; closest concept
+"Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Advanced or Metastatic Breast Cancer",408643008,Invasive carcinoma of breast (disorder),HR+/HER2- mBC; closest parent concept
+Allergic corneal marginal ulcers,5294002,Marginal corneal ulcer (disorder),Exact match
+Acute Myeloid Leukemia with FLT3 Internal Tandem Duplication,91861009,Acute myeloid leukemia (disorder),FLT3-ITD AML subtype; closest parent concept
+Candida Infections of Wounds,11519001,Cutaneous candidiasis (disorder),Closest concept
+Diabetic Peripheral Neuropathic Pain,230572002,Diabetic neuropathy (disorder),Diabetic peripheral neuropathic pain; closest concept
+Allergy to Cotton Linters,416098002,Allergy to substance (disorder),Cotton linter allergy; closest concept
+Drug-Induced Postanesthesia Respiratory Depression,57970007,Drug-induced respiratory depression (disorder),Exact match
+Renal Tubular Acidosis with Calcium Stones,363518003,Renal tubular acidosis (disorder),Closest concept
+Left Ventricular Systolic Dysfunction Post Myocardial Infarction,85232009,Left ventricular failure (disorder),Post-MI LVSD; closest concept
+Acute Otitis Media with Tympanostomy Tubes,65363002,Otitis media (disorder),AOM with tubes; closest concept
+Polyarticular Course Juvenile Idiopathic Arthritis,410796006,Polyarticular juvenile idiopathic arthritis (disorder),Exact match
+Premature LH Surge in Controlled Ovarian Hyperstimulation,34960005,Luteinizing hormone dysfunction (disorder),Premature LH surge in COS; closest concept
+Hypoxic Respiratory Failure,232569001,Hypoxic respiratory failure (disorder),Exact match
+Nongonococcal Urethritis and Cervicitis due to Chlamydia trachomatis,236681009,Chlamydial cervicitis (disorder),Closest concept
+Infected stasis ulcers,271568004,Varicose ulcer (disorder),Infected venous stasis ulcer; closest concept
+Gaucher Disease Type 1,186450009,"Gaucher's disease, type 1 (disorder)",Exact match
+Infant Botulism,414532008,Infant botulism (disorder),Exact match
+Low-Grade Upper Tract Urothelial Cancer,363349007,Malignant neoplasm of ureter (disorder),Low-grade upper tract UC; closest concept
+Non-Cystic Fibrosis Bronchiectasis,12295008,Bronchiectasis (disorder),Non-CF bronchiectasis; closest concept
+Bleeding during cardiovascular surgery,131148009,Bleeding (finding),Intraoperative cardiovascular surgical hemorrhage; closest concept
+Unintended Pregnancy,58532003,Unwanted pregnancy (finding),Exact match
+Tumor Mutational Burden-High Solid Tumors,108369006,Neoplasm (disorder),TMB-H solid tumors - no SNOMED-specific concept; closest parent
+Anorectal Inflammation,235796000,Proctitis (disorder),Anorectal inflammatory conditions; closest concept
+Oxybutynin Overdose,295245003,Oxybutynin overdose (disorder),Exact match
+Bacterial superinfection of fungal or viral infections,76981000,Superinfection (disorder),Bacterial superinfection; closest concept
+Systemic Sclerosis-Associated Interstitial Lung Disease,724776007,Systemic sclerosis-associated interstitial lung disease (disorder),Exact match
+Protein Catabolism Associated with Prolonged Corticosteroid Administration,302866009,Corticosteroid-induced disorder (disorder),Protein catabolism from chronic steroid use; closest concept
+Disseminated Mycobacterium avium Complex Disease,72321000,Mycobacterium avium-intracellulare complex infection (disorder),Disseminated MAC; closest concept
+Candida intra-abdominal abscess,78048006,Candidiasis (disorder),Closest concept - no specific SNOMED code for candidal intra-abdominal abscess
+Biallelic RPE65 Mutation-Associated Retinal Dystrophy,312163001,Leber's congenital amaurosis (disorder),Closest concept - RPE65 mutations cause LCA/retinal dystrophy
+Somatostatin Receptor-Positive Gastroenteropancreatic Neuroendocrine Tumors,449241000,Gastroenteropancreatic neuroendocrine neoplasm (disorder),SSTR+ GEP-NET; closest concept
+"Endocrine-Resistant, PIK3CA-Mutated, Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Locally Advanced or Metastatic Breast Cancer",408643008,Invasive carcinoma of breast (disorder),PIK3CA-mutated HR+/HER2- mBC; closest parent concept
+Solid Tumors with NTRK Gene Fusion,108369006,Neoplasm (disorder),NTRK fusion-positive solid tumors; no specific SNOMED concept
+Infantile Beriberi with Acute Collapse,14905001,Beriberi (disorder),Infantile beriberi with cardiovascular collapse; closest concept
+Hyperphosphatemia in End Stage Renal Disease,11259009,Hyperphosphataemia (disorder),ESRD-associated hyperphosphatemia; closest concept
+Thromboembolic Complication Associated with Cardiac Valve Replacement,233985008,Prosthetic heart valve thrombosis (disorder),Thromboembolic complication post valve replacement; closest concept
+Systemic Mastocytosis with Associated Hematological Neoplasm,413442006,Systemic mastocytosis with associated hematological neoplasm (disorder),Exact match
+Post-operative Inflammation Following Ocular Surgery,76627001,Postoperative inflammation (disorder),Post-ocular surgery inflammation; closest concept
+Internal Contamination with Plutonium,284518009,Internal contamination with radioactive material (disorder),Pu internal contamination; closest concept
+Platinum-Resistant Recurrent Epithelial Ovarian Cancer,314090007,Carcinoma of ovary (disorder),Platinum-resistant EOC; closest parent concept
+Organophosphorus Nerve Agent Poisoning,6502007,Organophosphate poisoning (disorder),Exact match
+Bronchospasm Occurring During Anesthesia,4960006,Bronchospasm (disorder),Intraoperative bronchospasm; closest concept
+Cerebral Angiospastic States,413758000,Cerebral vasospasm (disorder),Exact match
+Meningococcal Carrier State,412563001,Meningococcal carrier (finding),Exact match
+Acute Extracellular Fluid Volume Loss,1208832007,Acute extracellular fluid depletion (disorder),Exact match
+Extra-Pancreatic Neuroendocrine Tumor,449241000,Gastroenteropancreatic neuroendocrine neoplasm (disorder),Extra-pancreatic NET; closest concept
+Alkaline Urine,167261002,Urine alkaline (finding),Exact match
+Non-24-Hour Sleep-Wake Disorder,702453004,Non-24-hour sleep-wake rhythm disorder (disorder),Exact match
+Microsatellite Instability-High or Mismatch Repair Deficient Solid Tumors,108369006,Neoplasm (disorder),MSI-H/dMMR solid tumors - no single SNOMED concept; closest parent
+Internal contamination with radioactive cesium,284518009,Internal contamination with radioactive material (disorder),Cs-137 internal contamination; closest concept
+Neuroleptic Drug Overdose,68580006,Neuroleptic drug poisoning (disorder),Exact match
+Motor Fluctuations,279064005,Motor fluctuations in Parkinson's disease (disorder),Exact match
+Advanced or Metastatic HER2-Positive Breast Cancer,408643008,Invasive carcinoma of breast (disorder),Advanced HER2+ BC; closest parent concept
+Musculoligamentous Strains,125680007,Strain of ligament (disorder),Musculoligamentous strain; closest concept
+Mixed Infections of the Urethra and Cervix due to Chlamydia trachomatis and Neisseria gonorrhoeae,186946009,Mixed chlamydial and gonococcal infection of urethra (disorder),Exact match
+Candida Infections of Bladder Wall,11613002,Candidal cystitis (disorder),Exact match
+Neurofibromatosis Type 1 with Symptomatic Inoperable Plexiform Neurofibromas,92824003,Neurofibromatosis type 1 (disorder),NF1 inoperable plexiform NF; closest concept
+Delayed Postoperative Awakening,424426009,Postoperative confusion (disorder),Delayed emergence; closest concept
+Uncomplicated Urogenital Gonorrhea,15628003,Gonorrhea (disorder),Uncomplicated urogenital gonorrhea; closest concept
+Mixed seizure patterns,165227000,Mixed seizures (disorder),Exact match
+Carnitine Deficiency in End Stage Renal Disease Undergoing Dialysis,190966007,Carnitine deficiency (disorder),Dialysis-associated carnitine deficiency; closest concept
+Urinary Tract Symptoms following a Diagnostic Procedure,,,Not a disorder - procedural context / symptoms following diagnostic procedure
+"Aberrant Vaccinia Infection (Accidental Implantation in Eyes, Mouth, or Other Hazardous Areas)",186193001,Vaccinia (disorder),Aberrant vaccinia / accidental implantation; closest concept
+Chronic Rejection in Heart Allogeneic Transplant,399467009,Chronic rejection of cardiac transplant (disorder),Exact match
+Fusariosis,414079001,Fusariosis (disorder),Exact match
+Neonatal-Onset Multisystem Inflammatory Disease,400061001,Neonatal-onset multisystem inflammatory disease (disorder),Exact match
+PIK3CA-Related Overgrowth Spectrum (PROS),1187330002,PIK3CA-related overgrowth syndrome (disorder),Exact match
+Acute Uncomplicated Urethral and Cervical Gonorrhea,15628003,Gonorrhea (disorder),Acute uncomplicated gonorrhea; closest concept
+"Corneal injury from chemical, radiation or thermal burns or penetration of foreign bodies",418414003,Injury of cornea (disorder),Corneal injury; closest concept
+Diabetic Foot Infections,280137006,Diabetic foot infection (disorder),Exact match
+Delayed Neutrophil Recovery,250284006,Neutropenia (disorder),Delayed neutrophil engraftment/recovery; closest concept
+Candida Infections of Abdomen,78048006,Candidiasis (disorder),Abdominal candidiasis; closest concept
+Noncirrhotic Nonalcoholic Steatohepatitis with Moderate to Advanced Liver Fibrosis (F2 to F3),197315008,Nonalcoholic steatohepatitis (disorder),Non-cirrhotic NASH F2-F3; closest concept
+Organ Rejection in Heart Transplant,236016000,Cardiac transplant rejection (disorder),Exact match
+Left Ventricular Dysfunction following Myocardial Infarction,85232009,Left ventricular failure (disorder),Post-MI LV dysfunction; closest concept
+Metastatic Small Cell Lung Cancer,255125006,Metastatic small cell carcinoma of lung (disorder),Exact match
+Capecitabine Toxicity,405461003,Adverse reaction to capecitabine (disorder),Exact match
+Presumed Fungal Infection in Febrile Neutropenic Patients,67432001,Invasive fungal disease (disorder),Empiric antifungal indication; closest concept
+Methotrexate Toxicity,405484000,Adverse reaction to methotrexate (disorder),Exact match
+Hormone Receptor-Positive Advanced Breast Cancer,408643008,Invasive carcinoma of breast (disorder),HR+ advanced BC; closest parent concept
+Locally Recurrent or Locoregional Solid Malignancies,108369006,Neoplasm (disorder),Locoregionally advanced solid tumors; closest concept
+Life-threatening or uncontrolled bleeding due to rivaroxaban or apixaban,131148009,Bleeding (finding),Anticoagulant-associated major bleeding; closest concept
+Internal contamination with radioactive thallium,284518009,Internal contamination with radioactive material (disorder),Tl-201 internal contamination; closest concept
+Postoperative Sedation,,,Not a disorder - postoperative procedure/management
+Chronic Rejection in Liver Allogeneic Transplant,2610006,Chronic rejection of liver transplant (disorder),Exact match
+Pain from Tattoo Procedures,,,Not a disorder - procedural pain context
+Internal Contamination with Curium,284518009,Internal contamination with radioactive material (disorder),Cm internal contamination; closest concept
+Post-Surgical Incision,,,"Not a disorder - describes a surgical wound/incision, not a pathological state"
+Noncirrhotic Metabolic Dysfunction-Associated Steatohepatitis,197315008,Nonalcoholic steatohepatitis (disorder),MASH (non-cirrhotic); closest concept
+Parenteral Nutrition-Associated Cholestasis,235870009,Parenteral nutrition-associated liver disease (disorder),Exact match
+Candida Pleural Space Infection,78048006,Candidiasis (disorder),Candidal empyema/pleural infection; closest concept
+Severe Homozygous Cystinuria,37011000,Cystinuria (disorder),Severe homozygous form; closest concept
+Adult-Onset Still's Disease,35436003,Adult onset Still's disease (disorder),Exact match
+Acute nonspecific tenosynovitis,202845002,Acute tenosynovitis (disorder),Exact match
+Surgical Hematuria,53298000,Haematuria (finding),Surgical/procedural hematuria; closest concept
+Ventilator-Associated Bacterial Pneumonia,429271009,Ventilator-associated pneumonia (disorder),Exact match
+Heart Failure Post Myocardial Infarction,84114007,Heart failure (disorder),Post-MI heart failure; closest concept
+Candida Urinary Tract Infection,307534001,Urinary tract infection (disorder),Closest concept - candiduria: 405530003
+Tropane Alkaloid Poisoning,75367002,Tropane alkaloid poisoning (disorder),Exact match
+Poisoning by Anticholinesterase Agents,5702009,Anticholinesterase poisoning (disorder),Exact match
+Iron Deficiency Anemia in Hemodialysis-Dependent Chronic Kidney Disease,87522002,Iron deficiency anemia (disorder),HD-CKD iron deficiency anemia; closest concept
+Soman Nerve Agent Poisoning,6502007,Organophosphate poisoning (disorder),Soman (GD) nerve agent = organophosphate; closest concept
+Mixed Seizure Patterns,165227000,Mixed seizures (disorder),Exact match
+Relapsed Acute Promyelocytic Leukemia,1082201001,Relapsed acute promyelocytic leukemia (disorder),Exact match
+Type 1 Gaucher Disease,186450009,"Gaucher's disease, type 1 (disorder)",Exact match
+Candida Infections of Kidney,48819005,Renal candidiasis (disorder),Exact match
